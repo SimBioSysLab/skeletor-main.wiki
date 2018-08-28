@@ -3,9 +3,13 @@ Properties of our datasets
 ---
 dataset name, what type/types it represents (list filenames per type), how to access, block I/O?, syscall?, size, date, timespan (e.g. 1 week?) 
 ---
-| dataset name  | filenames type | how to access | trace type | size | date| timespan |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell | Content Cell  |  
-| Nexus 5 Smartphone Traces  | txt  | Content Cell  | block I/O  | 31.2 MB  | 2014 | 6 months  |  
-|||||||
-|||||||
+| Dataset name  | Filenames Type | How to access | Trace type | File size | Time Recorded| Timespan |environment|other|
+| -------------| ------------- | ------------- | ------------- | ------------- | ------------- | -------------|-|-|
+|**from SNIA**|
+| Systor '17 Traces  |   |    | block I/O | 51.9 GB  | 2016 | a month  |  
+| Nexus 5 Smartphone Traces  | 25 txt (18singular smartphone applications and 7 two applications running concurrently) |    | block I/O  | 31.2 MB  | 2014 | 6 months  | |8 colomn(start address in sectors/size in sectors/size in byte/wait/generate time/process start time/submit time/ finish time) 
+|FIU Traces||blkparse|block I/O|28.8 GB|2008-2009|3 months||too old?
+|FIU Filesystem SysCall Traces|||syscall|/|9/16/2014|7 days|
+|MobiGen Traces|text(facebook,twitter)|mobiGen (capture IOs of real application) / mobibench (replace the captured IO trace)|syscall|19.3 MB|2013|5 minutes|(block I/O behavior of five filesystems (EXT4, XFS,BTRFS, NILFS, and F2FS)from SQLite)|strace
+|iBench Traces|||syscall|115 MB|2011|7 days|
+
